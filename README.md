@@ -6,7 +6,7 @@ The full pack covers **48,965 English and Scottish matches, from 5 August 2008 t
 
 → **[Get the full pack on Whop](https://whop.com/oliviersportsdata/historical-uk-football-odds-9-competitions-100-uk-books-opening-closing/?utm_source=github&utm_medium=readme&utm_campaign=uk_football&utm_content=hero)** — 48,965 matches, 4,385,488 prices · also on [Gumroad](https://sportsdataolivier.gumroad.com/l/wglcnr?utm_source=github&utm_medium=readme&utm_campaign=uk_football&utm_content=gumroad_hero)
 
-This sample is cut from the full pack: the same 9 files, the same 213 columns, every row copied byte for byte. Only the number of matches differs.
+This sample is cut from the full pack: the same 9 files, the same 213 columns, every row copied byte for byte. Only the number of matches differs. A quick look at it, run on Kaggle: [UK Football Odds: Boxing Day & Cup Finals](https://www.kaggle.com/code/oliviersportsdata/uk-football-odds-boxing-day-cup-finals).
 
 ---
 
