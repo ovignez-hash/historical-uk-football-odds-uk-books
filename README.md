@@ -166,7 +166,11 @@ Share of matches with the bookmaker's opening and closing prices (Betfair Exchan
 
 → **[Get the full pack on Whop](https://whop.com/oliviersportsdata/historical-uk-football-odds-9-competitions-100-uk-books-opening-closing/?utm_source=github&utm_medium=readme&utm_campaign=uk_football&utm_content=footer)** · also on [Gumroad](https://sportsdataolivier.gumroad.com/l/wglcnr?utm_source=github&utm_medium=readme&utm_campaign=uk_football&utm_content=gumroad_footer)
 
-**Only part of the pack, other books, other Over/Under or Asian handicap lines?** Custom extracts on request: contact@oliviersportsdata.com. Once the scope and the price are agreed, a free sample of up to 25 matches from your own list, to check the data before you pay.
+**Only part of the pack, other books, other Over/Under or Asian handicap lines?** Custom extracts on request.
+
+**Custom samples are free for everyone: up to 25 matches, from your own list or picked at random by me.** No strings attached: it is your request and your custom file, and the sample is simply what you asked me to build for you. Just curious? Save yourself the wait: the public sample on this page is free too, and ready to download.
+
+A question or a custom sample: contact@oliviersportsdata.com
 
 ---
 
